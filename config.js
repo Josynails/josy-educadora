@@ -35,8 +35,8 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos da profissão de manicure e iniciar uma carreira profissional com acompanhamento.',
-      includes: ['Postura profissional, biossegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha.'],
-      bonus: ['Spa dos pés'],
+      includes: ['Postura profissional. Atendimento ao cliente, Biossegurança e técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e decoração francesinha.'],
+      bonus: ['Spa dos pés, Precificação e ficha de anamnese'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Especialização em Extensão de Unhas',
       tagline: 'Evolua sua técnica. Eleve seu padrão profissional.',
