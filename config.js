@@ -34,7 +34,7 @@ window.JOSY = {
   // Preencha modality/workload/nextClass/seats/price/certificate quando a Josy definir; campos null não aparecem.
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
-      blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
+      blurb: 'Caminho para conhecer os fundamentos da profissão de manicure e iniciar uma carreira profissional com acompanhamento.',
       includes: ['Postura profissional, biossegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha.'],
       bonus: ['Spa dos pés'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
