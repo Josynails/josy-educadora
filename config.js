@@ -37,7 +37,7 @@ window.JOSY = {
       bonus: ['Spa dos pés,'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Evolua sua técnica. Eleve seu padrão profissional.',
-      blurb: 'Eleve seu nível profissional e aperfeiçoe suas habilidades com o curso de extensão de unhas, que foi desenvolvido com uma abordagem teórica e prática, a formação proporcioana desenvolvimento de habilidades essenciais para realizar um trabalho com segurança, extensões de unhas com resistência, acabamento e naturalidade. É indicada para manicures e profissionais da área da beleza que desejam aprender ou aperfeiçoar a execução das técnicas e oferecer serviços com qualidade.',
+      blurb: 'Especialização em extensão de unhas para manicures que desejam aperfeiçoar suas habilidades e entregar resultados com mais segurança, resistência e naturalidade.',
       includes: ['Extensão de unhas com cuticulagem e esmaltação em gel'],
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: ['extensao', 'Extensão de unhas artificiais', 'nailart'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
