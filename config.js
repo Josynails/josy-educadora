@@ -180,7 +180,7 @@ window.JOSY = {
     reset: 'Refazer trilha'
   },
 
-  // Passos "A técnica em detalhes" (lista) e cartões da galeria horizontal
+  // Passos "A técnica por trás de uma profissional de excelência. " (lista) e cartões da galeria horizontal
   steps: ['Preparação da unha natural', 'Estrutura e extensão', 'Acabamento e brilho', 'Arte e detalhes'],
   gallery: [
     { img: 't08', caption: 'Extensão no molde F1', alt: 'Extensão de unhas no molde F1' },
