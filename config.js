@@ -154,7 +154,7 @@ window.JOSY = {
   facts: [
     { big: '26', count: 26, small: 'anos de experiência no\nuniverso das unhas e\n8 anos como educadora nail.' },
     { big: 'Formação', small: 'do básico ao avançado,\ncursos' },
-    { big: 'Mentoria', small: 'de unhas com\nnaturalidade' }
+    { big: 'Mentoria', small: 'Manicure Moderna\nAcompanhamento individual' }
   ],
 
   // Três destaques da seção "Conheça Josy Santos"
