@@ -169,7 +169,7 @@ window.JOSY = {
   paths: [
     { level: 'iniciante', img: '/assets/cuticulagem.webp', alt: 'Unhas naturais após a cuticulagem', title: 'Cuticulagem', text: 'Para quem deseja conhecer os fundamentos e iniciar sua aprendizagem.', cta: 'Ver formações' },
     { level: 'aperfeicoamento', img: 't15', alt: 'Esmaltação em gel com efeito magnético', title: 'Já trabalho com unhas', text: 'Para profissionais que procuram aperfeiçoamento, atualização ou novas técnicas.', cta: 'Ver formações' },
-    { level: 'especializacao', img: 't08', alt: 'Extensão de unhas no molde F1', title: 'Quero me especializar', text: 'Para profissionais interessadas em formações avançadas.', cta: 'Ver formações' }
+    { level: 'especializacao', img: '/assets/especializacao.webp', alt: 'Unhas alongadas com acabamento natural', title: 'Quero me especializar', text: 'Para profissionais interessadas em formações avançadas.', cta: 'Ver formações' }
   ],
 
   // Perguntas e título do resultado da "Trilha Nail"
