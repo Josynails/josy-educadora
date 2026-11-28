@@ -33,8 +33,8 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      includes: ['Postura profissional, bissegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha, spa dos pés.'],
-      bonus: ['Spa dos pés'],
+      includes: ['Postura profissional, bissegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha.'],
+      bonus: ['Spa dos pés,'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Formação para quem já trabalha com unhas',
       blurb: 'Eleve seu nível profissional e aperfeiçoe suas habilidades com o curso de extensão de unhas, que foi desenvolvido com uma abordagem teórica e prática, a formação proporcioana desenvolvimento de habilidades essenciais para realizar extensões de unhas com melhor estrutura, resistência, acabamento e naturalidade. É indicada para manicures e profissionais da área da beleza que desejam aprender ou aperfeiçoar a execução das técnicas e oferecer serviços com qualidade.',
