@@ -49,7 +49,7 @@ window.JOSY = {
       blurb: 'Formação avançada em extensão de unhas. Foi desenvolvida para manicures e nail designers que desejam aprimorar habilidades técnicas e se destacar. Uma formação completa com foco no aperfeiçoamento em formatos de unhas de salão. Durante a formação, você desenvolverá maior domínio  dos produtos, ferramentas e técnicas. Aprendendo a realizar uma extensão de unha com segurança, precisão e acabamento de excelência.',
       includes: ['Extensão de unhas + esmaltação em gel', 'Manutenção e remoção segura'],
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
-      areas: ['extensao', 'Extensão artificiais', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
+      areas: ['', 'Extensão artificiais no molde F¹', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
     { id:'t03', cat:'depoimento', caption:'Depoimento de aluna — Mentoria VIP', dur:'2:41' },
