@@ -41,7 +41,7 @@ window.JOSY = {
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Especialização em Extensão de Unhas',
       tagline: 'Evolua sua técnica. Eleve seu padrão profissional.',
       blurb: 'Desenvolvida para manicures e profissionais da beleza que desejam aperfeiçoar suas habilidades, esta formação combina conhecimento teórico e prática para desenvolver precisão, segurança e domínio técnico na aplicação de extensões de unhas.\n\nAprenda a executar cada etapa com atenção aos detalhes, desde a preparação da unha natural até a construção, estrutura e acabamento. Desenvolva resultados com resistência, naturalidade e qualidade profissional para oferecer serviços de maior valor às suas clientes.',
-      includes: ['Preparação da unha natural e biossegurança', 'Cuticulagem e esmaltação em gel','extensão de unhas no molde F¹', 'Acabamento, nivelamento e naturalidade', 'Cuidados para uma aplicação segura e duradoura'],
+      includes: ['Preparação da unha natural e biossegurança', 'Cuticulagem e esmaltação em gel','extensão de unhas no molde F¹', 'Banho de gel com naturalidade', 'Cuidados para uma aplicação segura e duradoura'],
       audience: 'Manicures e nail designers que já atuam na área e desejam aprimorar suas técnicas, elevar a qualidade dos serviços e fortalecer seu posicionamento profissional.',
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: [], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
@@ -77,7 +77,7 @@ window.JOSY = {
      artística e **palavra** para negrito. \n quebra a linha. */
   meta: {
     title: 'JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designers',
-    description: 'Conheça as formações profissionais de Josy Santos, educadora nail com 26 anos de experiência na área de manicure. Do básico ao avançado.'
+    description: 'Conheça as formações profissionais de Josy Santos, educadora nail São 26 anos de experiência no universo das unhas, de manicure á educadora nail com certificação reconhecida pelo MEC. Do básico ao avançado.'
   },
   texts: {
     'hero.eyebrow': 'A arte de transformar unhas em expressão de beleza, técnica e confinça',
