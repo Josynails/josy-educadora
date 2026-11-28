@@ -1,5 +1,7 @@
 window.JOSY = {
   demo: false,
+  // Foto da secao A educadora (vazio = mostra o monograma)
+  educatorPhoto: '/assets/josy-foto.webp',
   educator: 'Josylene Santos',
   experienceYears: 26,
   contact: {
