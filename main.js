@@ -18,6 +18,14 @@
     $$('[data-t]').forEach(el => { if (T[el.dataset.t] != null) el.innerHTML = mk(T[el.dataset.t]); });
     $('#heroH1').setAttribute('aria-label', [T['hero.title1'], T['hero.title2'], T['hero.title3']].join(' '));
     if (C.heroVideo) $('#heroVideo').src = C.heroVideo;
+    if (C.educatorPhoto) {
+      const box = $('.capsule--mono'), img = box && box.querySelector('img');
+      if (img) {
+        const mono = img.getAttribute('src');
+        img.onerror = () => { img.onerror = null; box.classList.remove('capsule--photo'); img.src = mono; };
+        box.classList.add('capsule--photo'); img.src = C.educatorPhoto; img.alt = 'Josy Santos, educadora nail';
+      }
+    }
     if (C.contact.whatsappDisplay) $('#waNum').textContent = C.contact.whatsappDisplay;
     $('#nav').innerHTML = C.nav.map(n => `<a href="${esc(n.href)}">${esc(n.label)}</a>`).join('');
     $('#ftrNav').innerHTML = C.nav.filter(n => n.footer).map(n => `<a href="${esc(n.href)}">${esc(n.label)}</a>`).join('');
