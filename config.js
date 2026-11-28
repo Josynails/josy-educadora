@@ -33,7 +33,7 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      includes: ['Postura profissional, bissegurança, atendimento ao cliente, técninas de embelezamento das mãos e dos pés com esmaltação tradicional'],
+      includes: ['Postura profissional, bissegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional'],
       bonus: ['Spa dos pés'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Formação para quem já trabalha com unhas',
