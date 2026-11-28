@@ -217,6 +217,12 @@ ul,ol{list-style:none}
 .course__inc li,.course__bonus li{font-size:.9rem;padding-left:1.2em;position:relative}
 .course__inc li:before{content:"\2713";position:absolute;left:0}
 .course__bonus li:before{content:"\2726";position:absolute;left:0}
+.course__intro{display:flex;flex-direction:column;gap:8px}
+.course__intro .course__b{margin:0;line-height:1.55;font-size:.88rem}
+.course__intro .course__areas span{line-height:1.45}
+.course__inc,.course__bonus{margin:0;padding:12px 14px}
+.course .course__inc li,.course .course__bonus li{font-size:.84rem;line-height:1.5}
+.course__inc li,.course__bonus li{padding-left:1.3em}
 .course__areas{display:flex;flex-wrap:wrap;gap:6px}
 .course__areas span{font-size:.7rem;color:var(--tx2);background:rgba(255,255,255,.06);padding:4px 10px;border-radius:99px}
 
