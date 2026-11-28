@@ -45,7 +45,7 @@ window.JOSY = {
       audience: 'Manicures e nail designers que já atuam na área e desejam aprimorar suas técnicas, elevar a qualidade dos serviços e fortalecer seu posicionamento profissional.',
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: [], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
-    { id: 'f-especializacao', level: 'especializacao', title: 'Formação avançada ',
+    { id: 'f-especializacao', level: 'Formatos', title: 'Formação avançada ',
       blurb: 'Formação avançada em extensão de unhas. Foi desenvolvida para manicures e nail designers que desejam ampliar habilidades técnicas e se destacar no universo da beleza. Uma formação completa com foco no aperfeiçoamento. Durante a formação, você desenvolverá maior domínio  dos produtos, ferramentas e técnicas. Aprendendo a realizar uma extensão de unha com segurança, precisão e acabamento de excelência.',
       includes: ['Extensão de unhas + esmaltação em gel', 'Manutenção e remoção segura'],
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
