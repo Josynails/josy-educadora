@@ -159,8 +159,8 @@ window.JOSY = {
 
   // Três destaques da seção "Conheça Josy Santos"
   stats: [
-    { big: '26', count: 26, small: 'anos de experiência\nna área de manicure' },
-    { big: 'Básico → avançado', small: 'aulas e cursos\nprofissionalizantes' },
+    { big: '26', count: 26, small: 'anos de experiência\nna profissão de manicure' },
+    { big: 'Básico → avançado', small: 'Mentoria e cursos\nprofissionalizantes' },
     { big: 'Naturalidade', small: 'especialidade em\nextensão de unhas' }
   ],
 
