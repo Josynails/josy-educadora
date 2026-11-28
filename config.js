@@ -19,7 +19,7 @@ window.JOSY = {
     { id: 'tecnica', label: 'Quero aperfeiçoar uma técnica específica', level: 'especializacao' }
   ],
   areas: [
-    { id: 'fundamentos', label: 'Aprenda e desenvolva habilidade com o Método Manicure Moderna. Metodologia que reúne aulas teóricas e práticas essenciais para quem está iniciando ou deseja aprimorar habiliades. Aprender técnicas essenciais para oferecer serviços com segurança e profissionalismo.' },
+    { id: 'fundamentos', label: 'Aprenda e desenvolva habilidade com o Método Manicure Moderna. Metodologia que reúne aulas teóricas e práticas essenciais para quem está iniciando ou deseja aprimorar habiliades. Aprender técnicas essenciais para oferecer serviços com segurança.' },
     { id: '',    label: '' },
     { id: 'nailart',     label: 'Nail art' },
     { id: 'acabamento',  label: 'Acabamento e técnica' }
