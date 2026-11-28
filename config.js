@@ -8,7 +8,7 @@ window.JOSY = {
     whatsappLabel: 'Falar no WhatsApp',       // texto do botão do topo e do botão flutuante
     whatsappMessage: 'Olá, Josy! Quero mais informações sobre as formações.', // mensagem que já aparece escrita na conversa
     instagram: 'josylenesantos.manicuremoderna',
-    email: ''
+    email: 'josylene.cn@gmail.com'
   },
   experience: [
     { id: 'inicio',  label: 'Ainda não comecei',                        level: 'iniciante' },
@@ -33,7 +33,7 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      includes: ['Embelezamento das mãos e dos pés com esmaltação tradicional'],
+      includes: ['Postura profissional, bissegurãnça, atendimento ao cliente, técinas de embelezamento das mãos e dos pés com esmaltação tradicional'],
       bonus: ['Spa dos pés'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Formação para quem já trabalha com unhas',
