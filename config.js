@@ -167,7 +167,7 @@ window.JOSY = {
   // Cartões "Qual é o seu próximo passo?" (level: iniciante | aperfeicoamento | especializacao)
   // img: número do vídeo (ex.: 't04') ou caminho de uma imagem (ex.: '/assets/img/foto.jpg')
   paths: [
-    { level: 'iniciante', img: 't04', alt: 'Unhas naturais com acabamento em gel', title: 'Estou começando', text: 'Para quem deseja conhecer os fundamentos e iniciar sua aprendizagem.', cta: 'Ver formações' },
+    { level: 'iniciante', img: '/assets/cuticulagem.webp', alt: 'Unhas naturais após a cuticulagem', title: 'Cuticulagem', text: 'Para quem deseja conhecer os fundamentos e iniciar sua aprendizagem.', cta: 'Ver formações' },
     { level: 'aperfeicoamento', img: 't15', alt: 'Esmaltação em gel com efeito magnético', title: 'Já trabalho com unhas', text: 'Para profissionais que procuram aperfeiçoamento, atualização ou novas técnicas.', cta: 'Ver formações' },
     { level: 'especializacao', img: 't08', alt: 'Extensão de unhas no molde F1', title: 'Quero me especializar', text: 'Para profissionais interessadas em formações avançadas.', cta: 'Ver formações' }
   ],
@@ -187,7 +187,7 @@ window.JOSY = {
   // Passos "A técnica por trás de uma profissional de excelência. " (lista) e cartões da galeria horizontal
   steps: ['Preparação da unha natural', 'Estrutura e extensão', 'Acabamento e brilho', 'Arte e detalhes'],
   gallery: [
-    { img: '/assets/cuticulagem.webp', caption: 'Cuticulagem', alt: 'Unhas naturais após a cuticulagem' },
+    { img: 't08', caption: 'Extensão no molde F1', alt: 'Extensão de unhas no molde F1' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
     { img: 't10', caption: 'Esmaltação efeito magnético', alt: 'Esmaltação efeito magnético' },
     { img: 't13', caption: 'Técnica de cuticulagem', alt: 'técnica de cuticulagem' },
