@@ -223,6 +223,8 @@ ul,ol{list-style:none}
 .course__inc,.course__bonus{margin:0;padding:12px 14px}
 .course .course__inc li,.course .course__bonus li{font-size:.84rem;line-height:1.5}
 .course__inc li,.course__bonus li{padding-left:1.3em}
+.course .course__areas span{background:none;padding:0;border-radius:0}
+.course .course__intro .course__areas{flex-direction:column;gap:6px}
 .course__areas{display:flex;flex-wrap:wrap;gap:6px}
 .course__areas span{font-size:.7rem;color:var(--tx2);background:rgba(255,255,255,.06);padding:4px 10px;border-radius:99px}
 
