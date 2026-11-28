@@ -33,16 +33,16 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      includes: ['Postura profissional, bissegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha.'],
-      bonus: ['Spa dos pés,'],
+      includes: ['Postura profissional, biossegurança, atendimento ao cliente, técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e francesinha.'],
+      bonus: ['Spa dos pés'],
       areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Evolua sua técnica. Eleve seu padrão profissional.',
-      blurb: 'Especialização em extensão de unhas para manicures que desejam aperfeiçoar suas habilidades e entregar resultados com mais segurança, resistência e naturalidade. Esta formação combina conhecimento teórico e prática para desencolver precisão, seurança e domínio técnico na aplicação de extensões de unhas.',
+      blurb: 'Especialização em extensão de unhas para manicures que desejam aperfeiçoar suas habilidades e entregar resultados com mais segurança, resistência e naturalidade. Esta formação combina conhecimento teórico e prática para desenvolver precisão, segurança e domínio técnico na aplicação de extensões de unhas.',
       includes: ['Extensão de unhas com cuticulagem e esmaltação em gel'],
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: ['extensao', 'Extensão de unhas artificiais', 'nailart'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-especializacao', level: 'especializacao', title: 'Formação avançada e especialização',
-      blurb: 'Formação avançada em extensão de unhas. Foi desenvolvida para manicures e nail designers que desejam apliar habilidades técnicas e se destacar no universo da beleza. Uma formação completa com foco no aperfeiçoamento. Durante a formação, você desenvolverá maior domínio  dos produtos, ferramentas e técnicas. Aprendendo a realizar uma extensão de unha com segurança, precisão e acabamento de excelência.',
+      blurb: 'Formação avançada em extensão de unhas. Foi desenvolvida para manicures e nail designers que desejam ampliar habilidades técnicas e se destacar no universo da beleza. Uma formação completa com foco no aperfeiçoamento. Durante a formação, você desenvolverá maior domínio  dos produtos, ferramentas e técnicas. Aprendendo a realizar uma extensão de unha com segurança, precisão e acabamento de excelência.',
       includes: ['Extensão de unhas + esmaltação em gel', 'Manutenção e remoção segura'],
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
       areas: ['extensao', 'Extensão artificiais', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
@@ -72,7 +72,7 @@ window.JOSY = {
      Troque só o que estiver entre aspas. Use *palavra* para o destaque em letra
      artística e **palavra** para negrito. \n quebra a linha. */
   meta: {
-    title: '*JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designrs',
+    title: 'JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designers',
     description: 'Conheça as formações profissionais de Josy Santos, educadora nail com 26 anos de experiência na área de manicure. Do básico ao avançado.'
   },
   texts: {
