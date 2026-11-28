@@ -84,7 +84,7 @@
   }
   function alignCourses() {
     const cards = [...list.querySelectorAll('.course')];
-    const parts = ['.course__top', 'h3', '.course__intro', '.course__inc'];
+    const parts = ['.course__top', 'h3'];
     parts.forEach(s => cards.forEach(c => { const e = c.querySelector(s); if (e) e.style.minHeight = ''; }));
     if (cards.length < 2 || cards[0].offsetLeft === cards[1].offsetLeft) return;
     parts.forEach(s => {
@@ -103,11 +103,13 @@
       <article class="course ${hl === c.id ? 'is-hl' : ''}" id="${c.id}" data-id="${c.id}">
         <div class="course__top"><span class="pill">${C.levels[c.level]}</span></div>
         <h3>${esc(c.title)}</h3>
+        ${c.tagline ? `<p class="course__tag">${esc(c.tagline)}</p>` : ''}
         <div class="course__intro">
           <p class="course__b">${esc(c.blurb)}</p>
           ${(c.areas && c.areas.length) ? `<div class="course__areas">${c.areas.map(a => `<span>${esc(areaLabel(a))}</span>`).join('')}</div>` : ''}
         </div>
-        ${(c.includes && c.includes.length) ? `<div class="course__inc"><b>O que você aprende</b><ul>${c.includes.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+        ${(c.includes && c.includes.length) ? `<div class="course__inc"><b>O que você vai aprender</b><ul>${c.includes.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+        ${c.audience ? `<div class="course__who"><b>Para quem é?</b><p>${esc(c.audience)}</p></div>` : ''}
         ${(c.bonus && c.bonus.length) ? `<div class="course__bonus"><b>✦ Bônus</b><ul>${c.bonus.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
         ${specs(c)}
         ${c.checkoutUrl
