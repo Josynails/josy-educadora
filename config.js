@@ -37,7 +37,7 @@ window.JOSY = {
       blurb: 'Caminho para conhecer os fundamentos da profissão de manicure e iniciar uma carreira profissional com acompanhamento.',
       includes: ['Postura profissional. Atendimento ao cliente, Biossegurança e técnicas de embelezamento das mãos e dos pés com esmaltação tradicional e decoração francesinha.'],
       bonus: ['Spa dos pés, Precificação e ficha de anamnese'],
-      areas: ['fundamentos', '.'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
+      areas: ['fundamentos', ''], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Especialização em Extensão de Unhas.',
       tagline: 'Evolua sua técnica. Eleve seu padrão profissional.',
       blurb: 'Desenvolvida para manicures e profissionais da beleza que desejam aperfeiçoar suas habilidades, esta formação combina conhecimento teórico e prática para desenvolver precisão, segurança e domínio técnico na aplicação de extensões de unhas.\n\nAprenda a executar cada etapa com atenção aos detalhes, desde a preparação da unha natural até a construção, estrutura e acabamento. Desenvolva resultados com resistência, naturalidade e qualidade profissional para oferecer serviços de maior valor às suas clientes.',
