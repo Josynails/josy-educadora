@@ -125,7 +125,7 @@
           : `<button class="btn" data-want="${c.id}" type="button">Falar com a Josy</button>`}
       </article>`).join('');
     alignCourses();
-    if (hasGsap && !reduce) gsap.from('.course', { opacity: 0, y: 30, duration: .8, stagger: .1, ease: 'power3.out' });
+    if (hasGsap && !reduce) gsap.from('.course', { opacity: 0, duration: .8, stagger: .1, ease: 'power3.out', clearProps: 'opacity' });
   }
   tabs.addEventListener('click', e => {
     const b = e.target.closest('.tab'); if (!b) return;
