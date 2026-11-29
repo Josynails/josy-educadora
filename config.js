@@ -20,7 +20,7 @@ window.JOSY = {
   ],
   areas: [
     { id: 'fundamentos', label: 'Fundamentos profissão de manicure' },
-    { id: '',    label: 'Extensão' },
+    { id: 'extensao',    label: 'Extensão' },
     { id: 'nailart',     label: 'Nail art' },
     { id: 'acabamento',  label: 'Técnica' }
   ],
@@ -35,12 +35,48 @@ window.JOSY = {
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
       blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      areas: ['fundamentos', 'extensao'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
+      includes: [
+        'Postura profissional e biossegurança',
+        'Atendimento ao cliente',
+        'Técnicas de embelezamento das mãos e dos pés',
+        'Cuticulagem',
+        'Esmaltação tradicional, francesinha e decorações'
+      ],
+      audience: [
+        'Quer ingressar na profissão de manicure',
+        'Deseja aprimorar suas habilidades',
+        'Busca conhecimento técnico, segurança e profissionalismo'
+      ],
+      areas: ['fundamentos'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Formação para quem já trabalha com unhas',
       blurb: 'Aperfeiçoamento e atualização para profissionais que buscam mais segurança e acabamento.',
+      includes: [
+        'Preparação da unha natural e biossegurança',
+        'Técnicas de extensão de unhas',
+        'Construção e estrutura com resistência',
+        'Cuticulagem e esmaltação em gel',
+        'Acabamento, nivelamento e naturalidade',
+        'Cuidados para uma aplicação segura e duradoura'
+      ],
+      audience: [
+        'Já atua na área como manicure ou nail designer',
+        'Deseja aprimorar suas técnicas',
+        'Quer elevar a qualidade dos serviços e fortalecer seu posicionamento profissional'
+      ],
       areas: ['extensao', 'acabamento', 'nailart'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-especializacao', level: 'especializacao', title: 'Formação avançada e especialização',
       blurb: 'Para profissionais interessadas em aprofundar uma técnica específica em nível avançado.',
+      includes: [
+        'Extensão de unhas e esmaltação em gel',
+        'Manutenção e remoção segura',
+        'Domínio dos produtos, ferramentas e técnicas',
+        'Extensão com segurança, precisão e acabamento de excelência'
+      ],
+      audience: [
+        'É manicure ou nail designer',
+        'Deseja ampliar suas habilidades técnicas',
+        'Quer se destacar no universo da beleza'
+      ],
       areas: ['extensao', 'nailart', 'acabamento'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
