@@ -20,7 +20,7 @@ window.JOSY = {
   ],
   areas: [
     { id: 'fundamentos', label: 'Fundamentos profissão de manicure' },
-    { id: 'extensao',    label: 'Extensão' },
+    { id: '.',    label: 'Extensão' },
     { id: 'nailart',     label: 'Nail art' },
     { id: 'acabamento',  label: 'Acabamento e técnica' }
   ],
