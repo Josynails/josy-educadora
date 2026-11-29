@@ -183,6 +183,7 @@ ul,ol{list-style:none}
 .tcard{flex:none;width:clamp(240px,23vw,360px);aspect-ratio:3/4.6;position:relative;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
 .tcard--lo{margin-top:12vh}
 .tcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tcard video{width:100%;height:100%;object-fit:cover;object-position:center 80%;display:block}
 .tcard:hover img{transform:scale(1.06)}
 .tcard figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 24px;background:linear-gradient(180deg,transparent,rgba(12,1,5,.9));font-size:.82rem;text-align:center}
 .tcard figcaption b{display:block;font:italic 700 1rem var(--script);color:var(--tx2);margin-bottom:2px}
