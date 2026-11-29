@@ -180,7 +180,6 @@ window.JOSY = {
     { video: '/assets/video/tecnica-01.mp4', img: '/assets/video/tecnica-01.jpg', caption: 'Técnica baby boomer', alt: 'Técnica baby boomer' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
     { img: 't10', caption: 'Esmaltação efeito magnético', alt: 'Esmaltação efeito magnético' },
-    { img: 't06', caption: 'Esmaltação em gel', alt: ' Esmaltaçao em gel' },
     { img: 't02', caption: 'Molde F1 sanduíche', alt: 'Técnica de molde F1 sanduíche' }
   ],
 
