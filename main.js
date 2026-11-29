@@ -35,7 +35,8 @@
     $('#eduStats').innerHTML = C.stats.map(f => stat(f, 'div')).join('');
     $('#pathsBox').innerHTML = C.paths.map((p, i) => `<button class="path" data-level="${esc(p.level)}" data-r><img src="${esc(imgUrl(p.img))}" alt="${esc(p.alt || '')}" loading="lazy"><span class="path__n">0${i + 1}</span><span class="path__body"><b>${esc(p.title)}</b><small>${esc(p.text)}</small><i>${esc(p.cta || 'Ver formações')} ${ARROW}</i></span></button>`).join('');
     $('#techSteps').innerHTML = C.steps.map((s, i) => `<li><b>0${i + 1}</b> ${esc(s)}</li>`).join('');
-    $('#techCards').innerHTML = C.gallery.map((g, i) => `<figure class="tcard${i % 2 ? ' tcard--lo' : ''}"><img src="${esc(imgUrl(g.img))}" alt="${esc(g.alt || g.caption)}" loading="lazy"><figcaption><b>0${i + 1}</b>${esc(g.caption)}</figcaption></figure>`).join('');
+    $('#techCards').innerHTML = C.gallery.map((g, i) => `<figure class="tcard${i % 2 ? ' tcard--lo' : ''}">${g.video ? `<video src="${esc(g.video)}" poster="${esc(imgUrl(g.img))}" aria-label="${esc(g.alt || g.caption)}" autoplay muted loop playsinline preload="metadata"></video>` : `<img src="${esc(imgUrl(g.img))}" alt="${esc(g.alt || g.caption)}" loading="lazy">`}<figcaption><b>0${i + 1}</b>${esc(g.caption)}</figcaption></figure>`).join('');
+    $$('#techCards video').forEach(el => { el.muted = true; el.play().catch(() => {}); });
     $('#flowList').innerHTML = C.flow.map((f, i) => `<li data-r><b>0${i + 1}</b><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></li>`).join('');
     $('#acc').innerHTML = C.faq.map(f => `<details><summary>${esc(f.q)}</summary><div><p>${esc(f.a)}</p></div></details>`).join('');
     const Q = C.quiz || {}; if (Q.back) $('#quizBack').textContent = Q.back; if (Q.reset) $('#quizReset').textContent = Q.reset;
