@@ -184,7 +184,7 @@ window.JOSY = {
   },
 
   // Passos "A técnica por trás de uma profissional de excelência. " (lista) e cartões da galeria horizontal
-  steps: ['Manicure profissional, fundamentos, postura, biossegurança, cuticulagem, esmaltação e decorações;', 'Aperfeiçoamento e técnicas. Manicure combinada, extensão de unhas no sistema gel, manutenção, esmaltação em gel, remoção segura;', 'Especialização em extensão de unhas no sistema gel. Formatos de salão com extensores fibra, molde F¹ e gel soft, aplicação, manutenção, acabamento e remoção segura;', 'Arte e detalhes'],
+  steps: ['Manicure profissional, fundamentos, postura, biossegurança, cuticulagem, esmaltação e decorações;', 'Aperfeiçoamento e técnicas. Manicure combinada, extensão de unhas no sistema gel, aplicação, esmaltação em gel, manutenção e remoção segura;', 'Especialização em extensão de unhas no sistema gel. Formatos de salão com extensores fibra, molde F¹ e gel soft, aplicação, manutenção, acabamento e remoção segura;', 'Mentoria Manicure Moderna. Uma formação completa, do básicco ao avançado, com desenvolvimento técnico e treinamento para atuar profissionalmente. Não importa em qual etapa você está. Existe uma formação para te levar ao próximo nível. '],
   gallery: [
     { video: '/assets/video/tecnica-01.mp4', img: '/assets/video/tecnica-01.jpg', caption: 'Técnica baby boomer', alt: 'Técnica baby boomer' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
