@@ -118,7 +118,7 @@
           ${(c.areas && c.areas.length) ? `<div class="course__areas">${c.areas.map(a => `<span>${esc(areaLabel(a))}</span>`).join('')}</div>` : ''}
         </div>
         ${(c.includes && c.includes.length) ? `<div class="course__inc"><b>O que você vai aprender</b><ul>${c.includes.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
-        ${c.audience ? `<div class="course__who"><b>Para quem é?</b><p>${esc(c.audience)}</p></div>` : ''}
+        ${(c.audience && c.audience.length) ? `<div class="course__who"><b>Para quem é esse curso</b>${Array.isArray(c.audience) ? `<p>Esse curso é para você que:</p><ul>${c.audience.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : `<p>${esc(c.audience)}</p>`}</div>` : ''}
         ${(c.bonus && c.bonus.length) ? `<div class="course__bonus"><b>✦ Bônus</b><ul>${c.bonus.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
         ${specs(c)}
         ${c.checkoutUrl
