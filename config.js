@@ -151,14 +151,14 @@ window.JOSY = {
 
   // Três destaques do topo. count = número que "sobe" na animação (opcional)
   facts: [
-    { big: '26', count: 26, small: 'anos de experiência no\nuniverso das unhas e\n8 anos como educadora nail.' },
+    { big: '27', count: 27, small: 'anos de experiência no\nuniverso das unhas e\n8 anos como educadora nail.' },
     { big: 'Formação', small: 'do básico ao avançado,\ncursos' },
     { big: 'Mentoria', small: 'Manicure Moderna\nAcompanhamento individual' }
   ],
 
   // Três destaques da seção "Conheça Josy Santos"
   stats: [
-    { big: '26', count: 26, small: 'anos de experiência\nna profissão de manicure' },
+    { big: '27', count: 27, small: 'anos de experiência\nna profissão de manicure' },
     { big: 'Básico → avançado', small: 'Mentoria e cursos\nprofissionalizantes' },
     { big: 'Naturalidade', small: 'especialidade em\nextensão de unhas' }
   ],
