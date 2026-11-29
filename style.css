@@ -229,7 +229,8 @@ ul,ol{list-style:none}
 .course__intro .course__b{white-space:pre-line}
 .course__who b{display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.1em}
 .course__who p{margin:0}
-.courses{align-items:start}
+.courses{align-items:stretch}
+.course .btn{margin-top:auto}
 /* leitura: letras maiores */
 .course .course__tag{font-size:1.15rem;line-height:1.45;color:var(--tx)}
 .course .course__intro .course__b,.course .course__who p{font-family:var(--sans);font-weight:400;font-size:1.05rem;line-height:1.65;color:var(--tx)}
