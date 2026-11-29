@@ -40,7 +40,7 @@ window.JOSY = {
       areas: ['fundamentos', ''], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Especialização em Extensão de Unhas.',
       tagline: 'Evolua sua técnica. Eleve seu padrão profissional.',
-      blurb: 'Desenvolvida para aperfeiçoar suas habilidades, esta formação combina conhecimento teórico e prática para desenvolver segurança e domínio técnico na aplicação de extensões de unhas.
+      blurb: 'Desenvolvida para aperfeiçoar suas habilidades, esta formação combina conhecimento teórico e prático para desenvolver segurança e domínio técnico na aplicação de extensões de unhas.
 
 Aprenda a executar cada etapa com atenção aos detalhes, desde a preparação da unha natural até a construção, estrutura e acabamento. Desenvolva resultados com resistência, naturalidade e qualidade profissional para oferecer serviços de maior valor às suas clientes..',
       includes: ['Preparação da unha natural e biossegurança', 'Cuticulagem e esmaltação em gel','extensão de unhas no molde F¹', 'Banho de gel com naturalidade', 'Cuidados para uma aplicação segura e duradoura'],
