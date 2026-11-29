@@ -176,7 +176,7 @@ window.JOSY = {
     q1: 'Qual sua experiência atual?',
     q2: 'O que você deseja aprender?',
     q3: 'Qual sua preferência de formação?',
-    result: 'Sua próxima etapa pode começar por aqui.',
+    result: 'Seu próximo nível começa por aqui.',
     btnGo: 'Conhecer minha formação',
     btnTalk: 'Falar com a educadora',
     back: '← Voltar',
