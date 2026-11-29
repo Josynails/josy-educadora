@@ -511,3 +511,11 @@ body{background:var(--bg)}
 .course__inc li::before{content:"\2714\FE0F"}
 .course__who li::before{content:"\2705"}
 .course__who p{margin:0;font-size:.9rem;color:var(--tx2)}
+
+/* cursos: bonus em destaque e chamada */
+.course__bonus{border-radius:18px;padding:16px 18px;background:linear-gradient(135deg,rgba(212,175,110,.3),rgba(212,175,110,.12));border:1.5px solid rgba(180,140,70,.55);box-shadow:0 16px 30px -22px rgba(150,110,40,.6)}
+.course__bonus b{display:block;margin-bottom:10px;font-size:1.02rem;font-weight:600;color:var(--tx)}
+.course__bonus ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.course__bonus li{position:relative;padding-left:1.4em;font-size:.95rem;font-weight:500;line-height:1.5;color:var(--tx)}
+.course__bonus li::before{content:"\2726";position:absolute;left:0}
+.course__cta{margin:0;font-size:.98rem;font-weight:500;line-height:1.55;color:var(--tx);text-align:center}
