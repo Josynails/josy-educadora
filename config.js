@@ -46,7 +46,7 @@ window.JOSY = {
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: [], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-especializacao', level: 'Especialização', title: 'Formação avançada em formatos de salão. ',
-      blurb: 'Formação avançada em extensão de unhas. Foi desenvolvida para manicures e nail designers que desejam aprimorar habilidades técnicas e se destacar. Uma formação completa com foco no aperfeiçoamento em formatos de unhas de salão. Durante a formação, você desenvolverá maior domínio  dos produtos, ferramentas e técnicas. Aprendendo a realizar uma extensão de unha com segurança, precisão e acabamento de excelência.',
+      blurb: '.',
       includes: ['Extensão de unhas + esmaltação em gel', 'Manutenção e remoção segura'],
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
       areas: ['', 'Extensão artificiais no molde F¹', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
