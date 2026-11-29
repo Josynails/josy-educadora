@@ -3,7 +3,7 @@ window.JOSY = {
   // Foto da secao A educadora (vazio = mostra o monograma)
   educatorPhoto: '/assets/josy-foto.webp',
   educator: 'Josylene Santos',
-  experienceYears: 26,
+  experienceYears: 27,
   contact: {
     whatsapp: '5565993378198',                 // número com DDI+DDD, só dígitos
     whatsappDisplay: '65 9337-8198',          // como o número aparece escrito no site
@@ -76,11 +76,11 @@ window.JOSY = {
      artística e **palavra** para negrito. \n quebra a linha. */
   meta: {
     title: 'JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designers',
-    description: 'Conheça as formações profissionais de Josy Santos, educadora nail. São 26 anos de experiência trabalhando como manicure, sendo á 07 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
+    description: 'Conheça as formações profissionais de Josy Santos, educadora nail. São 27 anos de experiência trabalhando como manicure, sendo á 07 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
   },
   texts: {
     'hero.eyebrow': 'A arte de transformar unhas em expressão de beleza, técnica e confiança',
-    'hero.sub': 'Conheça as formações e técnicas ensinadas por Josy Santos, educadora nail com uma trajetória construída ao longo de 26 anos de experiência na área.',
+    'hero.sub': 'Conheça as formações e técnicas ensinadas por Josy Santos, educadora nail com uma trajetória construída ao longo de 27 anos de experiência na área.',
     'proximo-passo.eyebrow': 'Para quem são as formações',
     'proximo-passo.title': 'Qual é o seu *próximo passo?*',
     'proximo-passo.lead': 'Cada caminho leva às formações compatíveis com o seu momento. Escolha o que mais se parece com você.',
@@ -90,7 +90,7 @@ window.JOSY = {
     'trilha.fine': 'Um guia de orientação, não um diagnóstico de habilidades.',
     'educadora.eyebrow': 'Conheça Josy Santos',
     'educadora.title': 'Mais que ensinar técnicas. *Compartilhar experiência.*',
-    'educadora.lead': 'Josylene Santos é mentora de manicure e especialista em extensão de unhas com naturalidade. Seu trabalho reúne **26 anos de experiência na área de manicure** e uma atuação que também inclui aulas e cursos profissionalizantes, **do básico ao avançado**.',
+    'educadora.lead': 'Josylene Santos é mentora de manicure e especialista em extensão de unhas com naturalidade. Seu trabalho reúne **27 anos de experiência na área de manicure** e uma atuação que também inclui aulas e cursos profissionalizantes, **do básico ao avançado**.',
     'evolucao.eyebrow': 'A jornada de aprendizagem',
     'evolucao.title': 'Sua evolução *começa aqui.*',
     'evolucao.lead': 'Três momentos possíveis de uma jornada educacional: dos fundamentos à especialização.',
