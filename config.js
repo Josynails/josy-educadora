@@ -33,50 +33,23 @@ window.JOSY = {
   levels: { iniciante: 'Iniciante', aperfeicoamento: 'Aperfeiçoamento', especializacao: 'Especialização' },
   // Preencha modality/workload/nextClass/seats/price/certificate quando a Josy definir; campos null não aparecem.
   courses: [
-    { id: 'f-iniciante', level: 'iniciante', title: 'Formação para quem está começando',
-      blurb: 'Caminho para conhecer os fundamentos e iniciar a aprendizagem com acompanhamento.',
-      includes: [
-        'Postura profissional e biossegurança',
-        'Atendimento ao cliente',
-        'Técnicas de embelezamento das mãos e dos pés',
-        'Cuticulagem',
-        'Esmaltação tradicional, francesinha e decorações'
-      ],
-      audience: [
-        'Quer ingressar na profissão de manicure',
-        'Deseja aprimorar suas habilidades',
-        'Busca conhecimento técnico, segurança e profissionalismo'
-      ],
+    { id: 'f-iniciante', level: 'iniciante', title: 'Curso Iniciante – Manicure Profissional 💅',
+      blurb: 'Aprenda do zero as técnicas essenciais para se tornar uma manicure profissional! Domine cuticulagem, esmaltação, decorações básicas, biossegurança e postura profissional.',
+      bonus: ['Precificação', 'SPA dos pés', 'Ficha de anamnese'],
+      cta: 'Invista em você, desenvolva suas habilidades e dê o primeiro passo rumo à sua independência financeira!',
+      button: 'Matricule-se já',
       areas: ['fundamentos'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
-    { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Formação para quem já trabalha com unhas',
-      blurb: 'Aperfeiçoamento e atualização para profissionais que buscam mais segurança e acabamento.',
-      includes: [
-        'Preparação da unha natural e biossegurança',
-        'Técnicas de extensão de unhas',
-        'Construção e estrutura com resistência',
-        'Cuticulagem e esmaltação em gel',
-        'Acabamento, nivelamento e naturalidade',
-        'Cuidados para uma aplicação segura e duradoura'
-      ],
-      audience: [
-        'Já atua na área como manicure ou nail designer',
-        'Deseja aprimorar suas técnicas',
-        'Quer elevar a qualidade dos serviços e fortalecer seu posicionamento profissional'
-      ],
+    { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Curso de Aperfeiçoamento – Extensão de Unhas 💅',
+      blurb: 'Evolua sua técnica na extensão de unhas! Domine a preparação da unha natural, a construção e estrutura, a cuticulagem, a esmaltação em gel e um acabamento com resistência e naturalidade.',
+      bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
+      cta: 'Aprimore suas habilidades, eleve a qualidade dos seus serviços e fortaleça seu posicionamento profissional!',
+      button: 'Matricule-se já',
       areas: ['extensao', 'acabamento', 'nailart'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
-    { id: 'f-especializacao', level: 'especializacao', title: 'Formação avançada e especialização',
-      blurb: 'Para profissionais interessadas em aprofundar uma técnica específica em nível avançado.',
-      includes: [
-        'Extensão de unhas e esmaltação em gel',
-        'Manutenção e remoção segura',
-        'Domínio dos produtos, ferramentas e técnicas',
-        'Extensão com segurança, precisão e acabamento de excelência'
-      ],
-      audience: [
-        'É manicure ou nail designer',
-        'Deseja ampliar suas habilidades técnicas',
-        'Quer se destacar no universo da beleza'
-      ],
+    { id: 'f-especializacao', level: 'especializacao', title: 'Curso de Especialização – Formação Avançada 💅',
+      blurb: 'Vá além na extensão de unhas! Aprofunde o domínio dos produtos, ferramentas e técnicas, com esmaltação em gel, manutenção, remoção segura e um acabamento de excelência.',
+      bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
+      cta: 'Amplie suas habilidades técnicas, conquiste um acabamento de excelência e se destaque no universo da beleza!',
+      button: 'Matricule-se já',
       areas: ['extensao', 'nailart', 'acabamento'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
