@@ -501,3 +501,13 @@ body{background:var(--bg)}
 @media(max-width:700px){.capsule.capsule--mono.capsule--photo{max-width:360px}}
 /* destaques do topo: M regular */
 .hero .hero__facts strong{font-family:'Poppins',system-ui,sans-serif;font-weight:500;letter-spacing:-.01em}
+
+/* cursos detalhados */
+.course__inc,.course__who{display:flex;flex-direction:column;gap:10px}
+.course__inc b,.course__who b{font-size:1rem;font-weight:600;color:var(--tx)}
+.course__inc ul,.course__who ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.course__inc li,.course__who li{position:relative;padding-left:1.75em;font-size:.9rem;line-height:1.5;color:var(--tx2)}
+.course__inc li::before,.course__who li::before{position:absolute;left:0;top:0}
+.course__inc li::before{content:"\2714\FE0F"}
+.course__who li::before{content:"\2705"}
+.course__who p{margin:0;font-size:.9rem;color:var(--tx2)}
