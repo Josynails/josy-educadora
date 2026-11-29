@@ -126,7 +126,7 @@ window.JOSY = {
   },
 
   // Vídeo do topo (arquivo dentro de assets/video/)
-  heroVideo: '/assets/video/hero.mp4',
+  heroVideo: '/assets/video/hero-preparacao.mp4',
 
   // Menu do topo (o rodapé usa os itens marcados com footer:true)
   nav: [
