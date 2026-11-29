@@ -93,7 +93,7 @@
   }
   function alignCourses() {
     const cards = [...list.querySelectorAll('.course')];
-    const parts = ['.course__top', 'h3'];
+    const parts = ['.course__top', 'h3', '.course__intro', '.course__bonus'];
     parts.forEach(s => cards.forEach(c => { const e = c.querySelector(s); if (e) e.style.minHeight = ''; }));
     if (cards.length < 2 || cards[0].offsetLeft === cards[1].offsetLeft) return;
     parts.forEach(s => {
@@ -115,15 +115,16 @@
         ${c.tagline ? `<p class="course__tag">${esc(c.tagline)}</p>` : ''}
         <div class="course__intro">
           <p class="course__b">${esc(c.blurb)}</p>
-          ${(c.areas && c.areas.length) ? `<div class="course__areas">${c.areas.map(a => `<span>${esc(areaLabel(a))}</span>`).join('')}</div>` : ''}
+          ${(!c.cta && c.areas && c.areas.length) ? `<div class="course__areas">${c.areas.map(a => `<span>${esc(areaLabel(a))}</span>`).join('')}</div>` : ''}
         </div>
         ${(c.includes && c.includes.length) ? `<div class="course__inc"><b>O que você vai aprender</b><ul>${c.includes.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
         ${(c.audience && c.audience.length) ? `<div class="course__who"><b>Para quem é esse curso</b>${Array.isArray(c.audience) ? `<p>Esse curso é para você que:</p><ul>${c.audience.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : `<p>${esc(c.audience)}</p>`}</div>` : ''}
-        ${(c.bonus && c.bonus.length) ? `<div class="course__bonus"><b>✦ Bônus</b><ul>${c.bonus.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+        ${(c.bonus && c.bonus.length) ? `<div class="course__bonus"><b>🎁 Bônus especiais</b><ul>${c.bonus.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+        ${c.cta ? `<p class="course__cta">${esc(c.cta)}</p>` : ''}
         ${specs(c)}
         ${c.checkoutUrl
           ? `<a class="btn" href="${esc(c.checkoutUrl)}" target="_blank" rel="noopener">Fazer minha inscrição</a>`
-          : `<button class="btn" data-want="${c.id}" type="button">Falar com a Josy</button>`}
+          : `<button class="btn" data-want="${c.id}" type="button">${esc(c.button || 'Falar com a Josy')}</button>`}
       </article>`).join('');
     alignCourses();
     if (hasGsap && !reduce) gsap.from('.course', { opacity: 0, duration: .8, stagger: .1, ease: 'power3.out', clearProps: 'opacity' });
@@ -134,7 +135,7 @@
   });
   list.addEventListener('click', e => {
     const b = e.target.closest('[data-want]'); if (!b) return;
-    const c = C.courses.find(x => x.id === b.dataset.want); if (C.contact.whatsapp) window.open('https://wa.me/' + C.contact.whatsapp + '?text=' + encodeURIComponent('Olá, Josy! Quero informações sobre a ' + c.title.toLowerCase() + '.'), '_blank', 'noopener'); else { interest.value = b.dataset.want; goTo('#inscricao'); }
+    const c = C.courses.find(x => x.id === b.dataset.want); if (C.contact.whatsapp) window.open('https://wa.me/' + C.contact.whatsapp + '?text=' + encodeURIComponent((c.button ? 'Olá, Josy! Quero me matricular no ' + c.title.replace(' 💅', '') + '.' : 'Olá, Josy! Quero informações sobre a ' + c.title.toLowerCase() + '.')), '_blank', 'noopener'); else { interest.value = b.dataset.want; goTo('#inscricao'); }
   });
   $$('.path').forEach(p => p.addEventListener('click', () => {
     currentLevel = p.dataset.level; renderTabs(); renderCourses(); goTo('#formacoes');
@@ -201,7 +202,7 @@
   evoTrack.addEventListener('click', e => { const b = e.target.closest('.evo__step'); if (b) showEvo(+b.dataset.i); });
   evoTrack.addEventListener('keydown', e => { if (e.key === 'ArrowRight') showEvo(Math.min(2, evoI + 1)); if (e.key === 'ArrowLeft') showEvo(Math.max(0, evoI - 1)); });
   evoPanel.addEventListener('click', e => { const b = e.target.closest('[data-want]'); if (b) list.dispatchEvent(new CustomEvent('wa', { detail: b.dataset.want })); });
-  list.addEventListener('wa', e => { const c = C.courses.find(x => x.id === e.detail); if (c && C.contact.whatsapp) window.open('https://wa.me/' + C.contact.whatsapp + '?text=' + encodeURIComponent('Olá, Josy! Quero informações sobre a ' + c.title.toLowerCase() + '.'), '_blank', 'noopener'); });
+  list.addEventListener('wa', e => { const c = C.courses.find(x => x.id === e.detail); if (c && C.contact.whatsapp) window.open('https://wa.me/' + C.contact.whatsapp + '?text=' + encodeURIComponent((c.button ? 'Olá, Josy! Quero me matricular no ' + c.title.replace(' 💅', '') + '.' : 'Olá, Josy! Quero informações sobre a ' + c.title.toLowerCase() + '.')), '_blank', 'noopener'); });
   showEvo(0);
 
   /* ---------- seção ativa no menu ---------- */
