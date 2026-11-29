@@ -97,7 +97,7 @@ window.JOSY = {
     'evolucao.fine': 'Representa uma possibilidade de jornada de aprendizagem, não uma promessa de resultados.',
     'tecnica.eyebrow': 'A arte por trás da técnica',
     'tecnica.title': 'A excelência está *nos detalhes.*',
-    'tecnica.lead': 'Preparação, estrutura, acabamento e arte: o olhar profissional está no cuidado com cada etapa.',
+    'tecnica.lead': 'Mais do que aprender procedimentos, desenvolva um olhar profissional.Domine cada etapa, aperfeiçoe sua técnica e conquiste resultados com segurança, precisão e acabamento impecável.',
     'aulas.eyebrow': 'Na prática',
     'aulas.title': 'Técnicas *em vídeo.*',
     'aulas.lead': 'Registros de atendimentos e aulas: veja o preparo, a aplicação e o acabamento de cada técnica.',
