@@ -76,7 +76,7 @@ window.JOSY = {
      artística e **palavra** para negrito. \n quebra a linha. */
   meta: {
     title: 'JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designers',
-    description: 'Conheça as formações profissionais de Josy Santos, educadora nail. São 27 anos de experiência trabalhando como manicure, sendo á 07 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
+    description: 'Conheça as formações profissionais de Josy Santos, educadora nail. São 27 anos de experiência trabalhando como manicure, sendo á 08 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
   },
   texts: {
     'hero.eyebrow': 'A arte de transformar unhas em expressão de beleza, técnica e confiança',
@@ -151,7 +151,7 @@ window.JOSY = {
 
   // Três destaques do topo. count = número que "sobe" na animação (opcional)
   facts: [
-    { big: '27', count: 27, small: 'anos de experiência no\nuniverso das unhas e\n8 anos como educadora nail.' },
+    { big: '27', count: 27, small: 'anos de experiência no\nuniverso das unhas e\n 8 anos como educadora nail.' },
     { big: 'Formação', small: 'do básico ao avançado,\ncursos' },
     { big: 'Mentoria', small: 'Manicure Moderna\nAcompanhamento individual' }
   ],
@@ -184,7 +184,7 @@ window.JOSY = {
   },
 
   // Passos "A técnica por trás de uma profissional de excelência. " (lista) e cartões da galeria horizontal
-  steps: ['Preparação da unha natural', 'Estrutura e extensão', 'Acabamento e brilho', 'Arte e detalhes'],
+  steps: ['Manicure profissional, fundamentos, postura, biossegurança, cuticulagem, esmaltação e decorações;', 'Estrutura e extensão', 'Acabamento e brilho', 'Arte e detalhes'],
   gallery: [
     { video: '/assets/video/tecnica-01.mp4', img: '/assets/video/tecnica-01.jpg', caption: 'Técnica baby boomer', alt: 'Técnica baby boomer' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
