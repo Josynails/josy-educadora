@@ -37,21 +37,19 @@ window.JOSY = {
       blurb: 'Caminho para conhecer os fundamentos da profissão de manicure e iniciar uma carreira profissional com acompanhamento.',
       includes: ['Postura profissional, técnicas de embelezamento das mãos e dos pés, cuticulagem, esmaltação tradicional e decorações.'],
       bonus: ['Spa dos pés'],
-      areas: ['fundamentos', ''], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
+      areas: ['fundamentos'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Especialização em Extensão de Unhas.',
       tagline: 'Evolua sua técnica. Eleve seu padrão profissional.',
-      blurb: 'Desenvolvida para aprimorar habilidades, esta formação combina conhecimento teórico e prático para desenvolver segurança e domínio técnico na aplicação de extensões de unhas.
-
-Aprenda a executar cada etapa com atenção aos detalhes, desde a preparação da unha natural até a construção, estrutura e acabamento. Desenvolva resultados com resistência, naturalidade e qualidade profissional para oferecer serviços de maior valor às suas clientes..',
+      blurb: 'Desenvolvida para aprimorar habilidades, esta formação combina conhecimento teórico e prático para desenvolver segurança e domínio técnico na aplicação de extensões de unhas.\n\nAprenda a executar cada etapa com atenção aos detalhes, desde a preparação da unha natural até a construção, estrutura e acabamento. Desenvolva resultados com resistência, naturalidade e qualidade profissional para oferecer serviços de maior valor às suas clientes..',
       includes: ['Preparação da unha natural e biossegurança', 'Cuticulagem e esmaltação em gel','extensão de unhas no molde F¹', 'Banho de gel com naturalidade', 'Cuidados para uma aplicação segura e duradoura'],
       audience: 'Manicures e nail designers que já atuam na área e desejam aprimorar suas técnicas, elevar a qualidade dos serviços e fortalecer seu posicionamento profissional.',
       bonus: ['Nail art francesinha', 'Blindagem de diamante 💎'],
       areas: [], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
-    { id: 'f-especializacao', level: 'Especialização', title: 'Formação avançada em formatos de salão. ',
-      blurb: '.',
+    { id: 'f-especializacao', level: 'especializacao', title: 'Formação avançada em formatos de salão. ',
+      blurb: '',
       includes: ['Extensão de unhas + esmaltação em gel', 'Manutenção e remoção segura'],
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
-      areas: ['', 'Extensão artificiais no molde F¹', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
+      areas: ['Extensão artificiais no molde F¹', 'nail art encapsulada, francesinha e acabamento profissional'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
     { id:'t03', cat:'depoimento', caption:'Depoimento de aluna — Mentoria VIP', dur:'2:41' },
