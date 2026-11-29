@@ -56,10 +56,8 @@ window.JOSY = {
     { id:'t17', cat:'gel',        caption:null, dur:'0:04' },
     { id:'t16', cat:'gel',        caption:null, dur:'0:03' },
     { id:'t11', cat:'gel',        caption:null, dur:'0:19' },
-    { id:'t07', cat:'gel',        caption:null, dur:'0:07' },
     { id:'t05', cat:'decoracao',  caption:null, dur:'0:04' },
     { id:'t04', cat:'gel',        caption:null, dur:'0:04' },
-    { id:'t12', cat:'gel',        caption:null, dur:'0:05' },
     { id:'t14', cat:'gel',        caption:null, dur:'0:04' }
   ],
   videoCats: { todos:'Todos', extensao:'Extensão', gel:'Esmaltação em gel', decoracao:'Decoração', depoimento:'Depoimento' },
@@ -182,7 +180,6 @@ window.JOSY = {
     { video: '/assets/video/tecnica-01.mp4', img: '/assets/video/tecnica-01.jpg', caption: 'Extensão no molde F1', alt: 'Finalização de unha com óleo' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
     { img: 't10', caption: 'Esmaltação efeito magnético', alt: 'Esmaltação efeito magnético' },
-    { img: 't13', caption: 'Técnica de cuticulagem', alt: 'técnica de cuticulagem' },
     { img: 't06', caption: 'Esmaltação em gel', alt: ' Esmaltaçao em gel' },
     { img: 't02', caption: 'Molde F1 sanduíche', alt: 'Técnica de molde F1 sanduíche' }
   ],
