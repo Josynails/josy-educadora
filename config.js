@@ -179,7 +179,7 @@ window.JOSY = {
   // Passos "A técnica por trás de uma profissional de excelência. " (lista) e cartões da galeria horizontal
   steps: ['Preparação da unha natural', 'Estrutura e extensão', 'Acabamento e brilho', 'Arte e detalhes'],
   gallery: [
-    { img: 't08', caption: 'Extensão no molde F1', alt: 'Extensão de unhas no molde F1' },
+    { video: '/assets/video/tecnica-01.mp4', img: '/assets/video/tecnica-01.jpg', caption: 'Extensão no molde F1', alt: 'Finalização de unha com óleo' },
     { img: 't15', caption: 'Esmalte em gel efeito magnético', alt: 'Esmaltação em gel efeito magnético' },
     { img: 't10', caption: 'Esmaltação efeito magnético', alt: 'Esmaltação efeito magnético' },
     { img: 't13', caption: 'Técnica de cuticulagem', alt: 'técnica de cuticulagem' },
