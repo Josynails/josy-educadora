@@ -22,7 +22,7 @@ window.JOSY = {
     { id: 'fundamentos', label: 'Fundamentos da profissão de manicure' },
     { id: 'extensao',    label: 'Extensão' },
     { id: 'nailart',     label: 'Nail art' },
-    { id: 'acabamento',  label: 'Técnica' }
+    { id: 'técnica',  label: 'Acabamento impecável.' }
   ],
   modalities: [
     { id: 'presencial', label: 'Presencial' },
