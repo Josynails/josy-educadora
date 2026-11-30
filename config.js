@@ -63,6 +63,7 @@ window.JOSY = {
     { id:'t08', cat:'extensao',   caption:'Extensão de unhas no molde F1', dur:'0:04' },
     { id:'t18', cat:'spa',        caption:'Spa dos pés', dur:'0:07' },
     { id:'t19', cat:'gel',        caption:'Curso VIP — Manicure combinada com esmaltação em gel', dur:'0:04' },
+    { id:'t20', cat:'alunas',     caption:'Aluna no curso de iniciante', dur:'0:15' },
     { id:'t02', cat:'extensao',   caption:'Técnica de molde F1 sanduíche', dur:'0:10' },
     { id:'t15', cat:'gel',        caption:'Esmaltação em gel efeito magnético', dur:'0:11' },
     { id:'t13', cat:'decoracao',  caption:'Técnica de manicure combinada', dur:'0:03' },
@@ -77,7 +78,7 @@ window.JOSY = {
     { id:'t04', cat:'gel',        caption:null, dur:'0:04' },
     { id:'t14', cat:'gel',        caption:null, dur:'0:04' }
   ],
-  videoCats: { todos:'Todos', extensao:'Extensão', gel:'Esmaltação em gel', decoracao:'Decoração', spa:'Spa dos pés', depoimento:'Depoimento' },
+  videoCats: { todos:'Todos', extensao:'Extensão', gel:'Esmaltação em gel', decoracao:'Decoração', spa:'Spa dos pés', alunas:'Alunas', depoimento:'Depoimento' },
   testimonials: [],
   /* ============================ TEXTOS DA PÁGINA ============================
      Troque só o que estiver entre aspas. Use *palavra* para o destaque em letra
