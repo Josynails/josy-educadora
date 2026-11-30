@@ -76,7 +76,7 @@ window.JOSY = {
      artística e **palavra** para negrito. \n quebra a linha. */
   meta: {
     title: 'JOSY SANTOS EDUCADORA NAIL — Formações profissionais para Manicures e Nail Designers',
-    description: 'Conheça as formações profissionais de Josy Santos, educadora nail. São 27 anos de experiência trabalhando como manicure, sendo 08 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
+    description: 'Conheça a mentoria e formações profissionalizantes de Josy Santos educadora nail. São 27 anos de experiência trabalhando como manicure, sendo 08 anos educadora nail com certificação reconhecida pelo MEC, Especialista em formação profissional.'
   },
   texts: {
     'hero.eyebrow': 'A arte de transformar unhas em expressão de beleza, técnica e confiança',
