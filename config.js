@@ -19,7 +19,7 @@ window.JOSY = {
     { id: 'tecnica', label: 'Quero aperfeiçoar uma técnica específica', level: 'especializacao' }
   ],
   areas: [
-    { id: 'fundamentos', label: 'Fundamentos profissão de manicure' },
+    { id: 'fundamentos', label: 'Fundamentos da profissão de manicure' },
     { id: 'extensao',    label: 'Extensão' },
     { id: 'nailart',     label: 'Nail art' },
     { id: 'acabamento',  label: 'Técnica' }
