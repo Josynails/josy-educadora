@@ -62,6 +62,8 @@ window.JOSY = {
     { id:'t03', cat:'depoimento', caption:'Depoimento. Mentorada — Mentoria Manicure Moderna', dur:'2:41' },
     { id:'t08', cat:'extensao',   caption:'Extensão de unhas no molde F1', dur:'0:04' },
     { id:'t18', cat:'spa',        caption:'Spa dos pés', dur:'0:07' },
+    { id:'t21', cat:'alunas',     caption:'Alunas praticando', dur:'0:18' },
+    { id:'t22', cat:'alunas',     caption:'Alunas praticando', dur:'0:08' },
     { id:'t19', cat:'gel',        caption:'Curso VIP — Manicure combinada com esmaltação em gel', dur:'0:04' },
     { id:'t20', cat:'alunas',     caption:'Aluna no curso de iniciante', dur:'0:15' },
     { id:'t02', cat:'extensao',   caption:'Técnica de molde F1 sanduíche', dur:'0:10' },
