@@ -209,7 +209,7 @@ window.JOSY = {
 
   // Dúvidas frequentes
   faq: [
-    { q: 'Para quem são as formações?', a: 'Para quem está começando e também para profissionais que desejam se aperfeiçoar — as aulas e cursos de Josy vão do básico ao avançado. Use a trilha Nail para ver o caminho mais compatível.' },
+    { q: 'Para quem são as formações?', a: 'Para quem está iniciando e também para profissionais que desejam atualizar técinicas — Os cursos vão do nível iniciante ao avançado com treinamento assistido pela educadora e a mentoria é uma formação completa. . Use a trilha Nail para ver o caminho mais compatível.' },
     { q: 'Preciso ter experiência?', a: 'Não. Nossos cursos são destinados tanto a iniciantes quanto a profissionais que desejam aperfeiçoar suas técnicas. Você pode começar do zero ou desenvolver ainda mais suas habilidades, com uma formação adequada ao seu nível técnico. Não precisa saber tudo para começar. Precisa dar o primeiro passo, faça sua matrícula e comece sua transformação profissional. '},
     { q: 'As aulas são presenciais ou online?', a: 'Modalidade das Aulas. As aulas são oferecidas nas modalidades presencial e on-line. Escolha a opção que melhor se adapta a sua disponibilidade e comece e insvestir no seu futuro profissional. Faça sua matrícula' },
     { q: 'Há certificado?', a: 'Ao finalizar o curso, a aluna receberá o certificado de conclusão com a carga horária correspondente.Os cursos são livres, oferecidos nas modalidades presenciais e on-line, conforme a ligislação vigente.O certificado comprova a participação e a conclusão do curso, podendo ser utilizado para fins de atualização e comprovação de atividade.' },
