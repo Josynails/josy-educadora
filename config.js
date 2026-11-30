@@ -53,7 +53,7 @@ window.JOSY = {
       areas: ['extensao', 'nailart', 'acabamento'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
-    { id:'t03', cat:'depoimento', caption:'Depoimento de Mentorada — Mentoria Manicure Moderna', dur:'2:41' },
+    { id:'t03', cat:'depoimento', caption:'Depoimento. Mentorada — Mentoria Manicure Moderna', dur:'2:41' },
     { id:'t08', cat:'extensao',   caption:'Extensão de unhas no molde F1', dur:'0:04' },
     { id:'t02', cat:'extensao',   caption:'Técnica de molde F1 sanduíche', dur:'0:10' },
     { id:'t15', cat:'gel',        caption:'Esmaltação em gel efeito magnético', dur:'0:11' },
