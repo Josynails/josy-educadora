@@ -354,6 +354,10 @@
   mm.add('(min-width: 861px)', () => {
     const row = $('#techRow');
     const dist = () => Math.max(0, row.scrollWidth - innerWidth);
+    // se o texto da esquerda for maior que a tela, reduz ate caber
+    const fitIntro = () => { const el = row.querySelector('.tech__intro'); if (!el) return; el.style.zoom = ''; const cs = getComputedStyle(row), room = row.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom); if (el.offsetHeight > room) el.style.zoom = Math.max(.6, room / el.offsetHeight); };
+    fitIntro(); document.fonts && document.fonts.ready.then(() => { fitIntro(); ScrollTrigger.refresh(); });
+    ScrollTrigger.addEventListener('refreshInit', fitIntro);
     gsap.to(row, {
       x: () => -dist(), ease: 'none',
       scrollTrigger: { trigger: '#techPin', pin: true, start: 'top top', end: () => '+=' + dist(), scrub: .7, invalidateOnRefresh: true, anticipatePin: 1, refreshPriority: 1 }
