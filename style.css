@@ -561,3 +561,7 @@ body{background:var(--bg)}
 @keyframes mentoriaBrilho{0%,100%{box-shadow:0 30px 60px -40px rgba(12,1,5,.7),0 0 18px -4px rgba(95,126,163,.45)}50%{box-shadow:0 30px 60px -40px rgba(12,1,5,.7),0 0 38px 2px rgba(95,126,163,.75)}}
 @keyframes mentoriaReflexo{0%,55%{background-position:130% 0}100%{background-position:-60% 0}}
 @media (prefers-reduced-motion:reduce){.courses #f-mentoria,.courses #f-mentoria::after{animation:none}.courses #f-mentoria{box-shadow:0 0 26px -2px rgba(95,126,163,.65)}.courses #f-mentoria::after{display:none}}
+
+/* alunas praticando lado a lado, do mesmo tamanho (filtro Alunas) */
+.vgrid .vc[data-id="t21"]:first-child{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+.vgrid .vc[data-id="t21"]:first-child .vc__t b{font-size:inherit}
