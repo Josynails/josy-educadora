@@ -66,6 +66,7 @@ window.JOSY = {
     { id:'t22', cat:'alunas',     caption:'Alunas praticando', dur:'0:08' },
     { id:'t19', cat:'gel',        caption:'Curso VIP — Manicure combinada com esmaltação em gel', dur:'0:04' },
     { id:'t20', cat:'alunas',     caption:'Aluna no curso de iniciante', dur:'0:15' },
+    { id:'t23', cat:'gel',        caption:'Treino prático de esmaltação em gel', dur:'0:13' },
     { id:'t02', cat:'extensao',   caption:'Técnica de molde F1 sanduíche', dur:'0:10' },
     { id:'t15', cat:'gel',        caption:'Esmaltação em gel efeito magnético', dur:'0:11' },
     { id:'t13', cat:'decoracao',  caption:'Técnica de manicure combinada', dur:'0:03' },
