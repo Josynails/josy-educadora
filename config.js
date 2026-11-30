@@ -30,7 +30,7 @@ window.JOSY = {
     { id: 'hibrida',    label: 'Híbrida' },
     { id: 'conhecer',   label: 'Quero conhecer as opções' }
   ],
-  levels: { iniciante: 'Iniciante', aperfeicoamento: 'Aperfeiçoamento', especializacao: 'Especialização' },
+  levels: { iniciante: 'Iniciante', aperfeicoamento: 'Aperfeiçoamento', especializacao: 'Especialização', mentoria: 'Mentoria' },
   // Preencha modality/workload/nextClass/seats/price/certificate quando a Josy definir; campos null não aparecem.
   courses: [
     { id: 'f-iniciante', level: 'iniciante', title: 'Curso Iniciante – Manicure Profissional 💅',
@@ -50,7 +50,13 @@ window.JOSY = {
       bonus: ['Nail art encapsulada', 'Banho de gel', 'Blindagem de diamante 💎'],
       cta: 'Amplie suas habilidades técnicas, conquiste um acabamento de excelência e se destaque no universo da beleza!',
       button: 'Matricule-se já',
-      areas: ['extensao', 'nailart', 'acabamento'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
+      areas: ['extensao', 'nailart', 'acabamento'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
+    { id: 'f-mentoria', level: 'mentoria', title: 'Mentoria – Manicure Moderna 💅',
+      blurb: 'Uma formação completa, do básico ao avançado, com acompanhamento individual, desenvolvimento técnico e treinamento para atuar profissionalmente.',
+      bonus: ['Acompanhamento individual', 'Desenvolvimento técnico', 'Treinamento para atuar profissionalmente'],
+      cta: 'Não importa em qual etapa você está: existe uma formação para te levar ao próximo nível!',
+      button: 'Matricule-se já',
+      areas: [], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null }
   ],
   videos: [
     { id:'t03', cat:'depoimento', caption:'Depoimento. Mentorada — Mentoria Manicure Moderna', dur:'2:41' },
