@@ -36,7 +36,7 @@ window.JOSY = {
     { id: 'f-iniciante', level: 'iniciante', title: 'Curso Iniciante – Manicure Profissional 💅',
       blurb: 'Aprenda do zero as técnicas essenciais para se tornar uma manicure profissional! Domine cuticulagem, esmaltação, decorações básicas, biossegurança e postura profissional.',
       bonus: ['Precificação', 'SPA dos pés', 'Ficha de anamnese'],
-      cta: 'Invista em você, desenvolva suas habilidades e dê o primeiro passo rumo à sua independência financeira!',
+      cta: 'Invista em você, desenvolva habilidades e dê o primeiro passo rumo à sua independência financeira!',
       button: 'Matricule-se já',
       areas: ['fundamentos'], modality: null, workload: null, nextClass: null, seats: null, price: null, certificate: null, checkoutUrl: null },
     { id: 'f-aperfeicoamento', level: 'aperfeicoamento', title: 'Curso de Aperfeiçoamento – Extensão de Unhas 💅',
