@@ -167,6 +167,9 @@
   if (C.contact.whatsapp) $$('.hdr__cta,.fab').forEach(a => { a.href = $('#waDirect').href; a.target = '_blank'; a.rel = 'noopener'; a.dataset.wa = 1; (a.querySelector('span') || a).textContent = C.contact.whatsappLabel || 'Falar no WhatsApp'; });
   /* ---------- vídeos: galeria + lightbox ---------- */
   const vgrid = $('#vgrid'), vtabs = $('#vtabs'), lb = $('#lb'), lbV = $('#lbV'); let vcat = 'todos';
+  // videos sempre sem audio
+  lbV.muted = true; lbV.defaultMuted = true;
+  lbV.addEventListener('volumechange', () => { if (!lbV.muted) lbV.muted = true; });
   function renderVideos() {
     vtabs.innerHTML = Object.entries(C.videoCats).map(([id, l]) => `<button class="tab" role="tab" data-c="${id}" aria-selected="${id === vcat}">${l}</button>`).join('');
     const arr = C.videos.filter(v => vcat === 'todos' || v.cat === vcat);
