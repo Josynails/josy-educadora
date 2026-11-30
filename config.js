@@ -152,7 +152,7 @@ window.JOSY = {
   // Três destaques do topo. count = número que "sobe" na animação (opcional)
   facts: [
     { big: '27', count: 27, small: 'anos de experiência no\nuniverso das unhas e\n 8 anos como educadora nail.' },
-    { big: 'Formação', small: 'do básico ao avançado,\ncursos' },
+    { big: 'Formação', small: 'Nível iniciante ao avançado,\ncursos' },
     { big: 'Mentoria', small: 'Manicure Moderna\nAcompanhamento individual' }
   ],
 
@@ -204,7 +204,7 @@ window.JOSY = {
     { title: 'Escolha a formação', text: 'Use a trilha ou os caminhos acima para ver o que combina com você.' },
     { title: 'Fale com a equipe', text: 'Envie seu contato e tire dúvidas sobre conteúdo, turmas e condições.' },
     { title: 'Confirme sua vaga', text: 'Formas de pagamento, materiais e certificação são informados antes da inscrição.' },
-    { title: 'Comece a aprender', text: 'Receba as orientações da turma e dê o primeiro passo na sua formação.' }
+    { title: 'Comece a aprender', text: 'Receba as orientações da turma e dê o primeiro passo para construir sua carreira profissional.' }
   ],
 
   // Dúvidas frequentes
