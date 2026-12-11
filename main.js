@@ -169,7 +169,7 @@
   const vgrid = $('#vgrid'), vtabs = $('#vtabs'), lb = $('#lb'), lbV = $('#lbV'); let vcat = 'todos';
   // videos sempre sem audio
   lbV.muted = true; lbV.defaultMuted = true;
-  lbV.addEventListener('volumechange', () => { if (!lbV.muted) lbV.muted = true; });
+  lbV.addEventListener('volumechange', () => { if (!lbV.muted && lbV.dataset.mudo === '1') lbV.muted = true; });
   function renderVideos() {
     vtabs.innerHTML = Object.entries(C.videoCats).map(([id, l]) => `<button class="tab" role="tab" data-c="${id}" aria-selected="${id === vcat}">${l}</button>`).join('');
     const arr = C.videos.filter(v => vcat === 'todos' || v.cat === vcat);
@@ -180,7 +180,7 @@
   vtabs.addEventListener('click', e => { const b = e.target.closest('.tab'); if (b) { vcat = b.dataset.c; renderVideos(); } });
   vgrid.addEventListener('click', e => {
     const b = e.target.closest('.vc'); if (!b) return; const v = C.videos.find(x => x.id === b.dataset.id);
-    lbV.src = '/assets/aulas/' + v.id + '.mp4'; $('#lbC').textContent = v.caption || ''; lb.hidden = false; document.body.style.overflow = 'hidden'; lbV.play().catch(() => {});
+    const comSom = v.cat === 'depoimento'; lbV.dataset.mudo = comSom ? '0' : '1'; lbV.muted = !comSom; lbV.src = '/assets/aulas/' + v.id + '.mp4'; $('#lbC').textContent = v.caption || ''; lb.hidden = false; document.body.style.overflow = 'hidden'; lbV.play().catch(() => {});
   });
   const closeLb = () => { lb.hidden = true; lbV.pause(); lbV.removeAttribute('src'); lbV.load(); document.body.style.overflow = ''; };
   $('#lbX').addEventListener('click', closeLb); lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
@@ -188,7 +188,7 @@
   renderVideos();
   testis.addEventListener('click', e => {
     const b = e.target.closest('.tv'); if (!b) return; const v = C.videos.find(x => x.id === b.dataset.id);
-    lbV.src = '/assets/aulas/' + v.id + '.mp4'; $('#lbC').textContent = v.caption || ''; lb.hidden = false; document.body.style.overflow = 'hidden'; lbV.play().catch(() => {});
+    const comSom = v.cat === 'depoimento'; lbV.dataset.mudo = comSom ? '0' : '1'; lbV.muted = !comSom; lbV.src = '/assets/aulas/' + v.id + '.mp4'; $('#lbC').textContent = v.caption || ''; lb.hidden = false; document.body.style.overflow = 'hidden'; lbV.play().catch(() => {});
   });
 
   /* ---------- evolução: jornada em 3 momentos ---------- */
